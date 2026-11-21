@@ -1,6 +1,6 @@
 # PhialeTech.Grid.Samples.Wpf
 
-Eight focused WPF examples using Phiale.Grid NuGet packages and MVVM.
+Nine focused WPF examples using Phiale.Grid NuGet packages and MVVM.
 The tutorial sequence separates full in-memory work from real on-demand reads.
 
 ## Requirements and first run
@@ -34,6 +34,7 @@ for every sample, test and both build configurations; see Local binary candidate
 | [06 — REST snapshot](Samples/06-RestSnapshot/README.md) | Select supplier price batch, edit locally, save through REST with version conflicts and server validation. | Complete selected REST snapshot, local work, remote commit. |
 | [07 — Row details](Samples/07-RowDetails/README.md) | Application-owned UserControl inside an expanded row. | Read-only detail presentation. |
 | [08 — Nested Grid](Samples/08-NestedGrid/README.md) | Editable location master and asset detail; independent buffers and SQLite saves. | Complete local sets, separate buffered sessions. |
+| [09 — ABAC](Samples/09-Abac/README.md) | Switch users, limit salary visibility by team and leadership, and edit the assigned warehouse. | SQLite builds JSON with access decisions. Warehouse edits use a buffered local save. |
 
 UI virtualization prepares only the needed presentation area in every example.
 Data virtualization is separate: example 02 reads needed windows instead of first
@@ -102,7 +103,7 @@ Grid or Design source projects. Removing the local override restores the normal
 published package selection.
 
 For an explicit public-package check, pass -p:UseLocalPhialePackages=false.
-The current release selects Grid 2.0.0-preview.12 and Design 0.1.0-preview.49.
+The sample projects select Grid 2.0.0-preview.13 and Design 0.1.0-preview.52.
 
 ## Public release verification — 2026-11-19
 

@@ -1,7 +1,7 @@
 <Project>
   <PropertyGroup>
-    <PhialeGridVersion Condition="'$(PhialeGridVersion)' == ''">2.0.0-preview.12</PhialeGridVersion>
-    <PhialeDesignWpfVersion Condition="'$(PhialeDesignWpfVersion)' == ''">0.1.0-preview.49</PhialeDesignWpfVersion>
+    <PhialeGridVersion Condition="'$(PhialeGridVersion)' == ''">2.0.0-preview.13</PhialeGridVersion>
+    <PhialeDesignWpfVersion Condition="'$(PhialeDesignWpfVersion)' == ''">0.1.0-preview.52</PhialeDesignWpfVersion>
   </PropertyGroup>
   <!-- Local binary candidates are opt-in and never required by a fresh clone. -->
   <Import Project="LocalPackages.props" Condition="Exists('LocalPackages.props') And '$(UseLocalPhialePackages)' != 'false'" />
