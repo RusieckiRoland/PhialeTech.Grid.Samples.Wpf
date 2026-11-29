@@ -103,7 +103,7 @@ Grid or Design source projects. Removing the local override restores the normal
 published package selection.
 
 For an explicit public-package check, pass -p:UseLocalPhialePackages=false.
-The sample projects select Grid 2.0.0-preview.13 and Design 0.1.0-preview.52.
+The sample projects select Grid 2.0.0-preview.15 and Design 0.1.0-preview.54.
 
 ## Public release verification — 2026-11-19
 
